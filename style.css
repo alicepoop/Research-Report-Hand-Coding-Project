@@ -1,0 +1,22 @@
+body {
+  width: 1024px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+h1 { text-align: center; }
+
+#images { text-align: center; }
+#images img { width: 300px; height: 220px; object-fit: cover; margin: 10px; }
+#images .header-image { display: block; width: 1024px; height: 350px; margin: 10px 0 20px; }
+
+#paragraphs p { margin: 20px 0; }
+
+/* This class styles two paragraphs differently. */
+.special-paragraph { color: darkblue; background-color: #eeeeee; padding: 10px; }
+
+/* This ID gives the key-takeaway paragraph a unique style. */
+#key-takeaway { color: white; background-color: darkgreen; padding: 15px; }
+
+a { color: blue; }
